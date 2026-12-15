@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Sajim Tools</string>
+    <string name="brand_header">SAJIM TOOLS</string>
+    <string name="brand_footer">SAJIM ELECTRIC &amp; HARDWARE</string>
+
+    <!-- Navigation & Drawer -->
+    <string name="cd_open_menu">Open menu</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_open_history">Open calculation history</string>
+    <string name="nav_weight">Weight Calculator</string>
+    <string name="nav_converter">Measurement Converter</string>
+    <string name="nav_discount">Discount Calculator</string>
+    <string name="nav_emi">Loan EMI Calculator</string>
+    <string name="nav_history">History</string>
+    <string name="drawer_theme_title">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <!-- Common Actions & Messages -->
+    <string name="action_calculate">Calculate</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied!</string>
+    <string name="action_copy_result">Copy Result</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="msg_copied">Copied!</string>
+    <string name="msg_calculate_first">Calculate first</string>
+    <string name="placeholder_zero">0</string>
+    <string name="placeholder_enter_value">Enter value</string>
+
+    <!-- Weight Calculator -->
+    <string name="title_weight_calculator">Weight Calculator</string>
+    <string name="tab_weight_to_price">Weight to Price</string>
+    <string name="tab_price_to_weight">Price to Weight</string>
+    <string name="label_price_per_kg">Price per KG (₹)</string>
+    <string name="label_weight_gram">Weight (Gram)</string>
+    <string name="label_amount_paid">Amount Paid (₹)</string>
+    <string name="result_total_price">Total Price</string>
+    <string name="result_weight">Weight</string>
+    <string name="result_in_kg">In KG</string>
+    <string name="result_details">Details</string>
+
+    <!-- Measurement Converter -->
+    <string name="title_measurement_converter">Measurement Converter</string>
+    <string name="label_value">Value</string>
+    <string name="label_from_unit">From unit</string>
+    <string name="cd_toggle_minus">Toggle negative sign</string>
+    <string name="note_converter_reference">1 inch = 25.4 mm = 8 soot · 1 soot = 3.175 mm</string>
+    <string name="unit_mm">Millimeter (mm)</string>
+    <string name="unit_cm">Centimeter (cm)</string>
+    <string name="unit_m">Meter (m)</string>
+    <string name="unit_in">Inch (in)</string>
+    <string name="unit_ft">Feet (ft)</string>
+    <string name="unit_yd">Yard (yd)</string>
+    <string name="unit_soot">Soot (সূত)</string>
+
+    <!-- Discount Calculator -->
+    <string name="title_discount_calculator">Discount Calculator</string>
+    <string name="label_original_price">Original Price (₹)</string>
+    <string name="label_discount_percent">Discount Percentage (%)</string>
+    <string name="result_final_price">Final Price</string>
+    <string name="result_discount_amount">Discount Amount</string>
+
+    <!-- Loan EMI Calculator -->
+    <string name="title_emi_calculator">Loan EMI Calculator</string>
+    <string name="label_loan_amount">Loan Amount (₹)</string>
+    <string name="label_annual_interest">Annual Interest Rate (%)</string>
+    <string name="label_loan_tenure">Loan Tenure</string>
+    <string name="label_tenure_in">Tenure in</string>
+    <string name="tenure_months">Months</string>
+    <string name="tenure_years">Years</string>
+    <string name="result_monthly_emi">Monthly EMI</string>
+    <string name="result_total_interest">Total Interest</string>
+    <string name="result_total_payment">Total Payment</string>
+    <string name="result_summary">Summary</string>
+
+    <!-- History -->
+    <string name="title_history">History</string>
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_subtitle">Results you calculate appear here automatically for 30 days.</string>
+    <string name="history_clear_all">Clear all history</string>
+    <string name="history_clear_dialog_title">Clear all history?</string>
+    <string name="history_clear_dialog_message">This will permanently remove all saved calculations on this device.</string>
+    <string name="history_clear_confirm">Delete All</string>
+    <string name="history_storage_note">History is stored locally on this device for 30 days.</string>
+    <string name="msg_history_cleared">History cleared</string>
+</resources>

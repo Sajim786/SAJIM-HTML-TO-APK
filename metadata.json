@@ -1,0 +1,6 @@
+{
+  "name": "Sajim Tools",
+  "description": "Offline hardware & electric shop calculator suite with Weight Calculator, Measurement Converter (including Soot), Discount Calculator, Loan EMI Calculator, and 30-day history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
